@@ -1,0 +1,5 @@
+../hmac_sha256/sha256.c:100:13:TransformFunction	320	static
+../hmac_sha256/sha256.c:152:6:Sha256Initialise	16	static
+../hmac_sha256/sha256.c:173:6:Sha256Update	48	static
+../hmac_sha256/sha256.c:211:6:Sha256Finalise	40	static
+../hmac_sha256/sha256.c:258:6:Sha256Calculate	136	static

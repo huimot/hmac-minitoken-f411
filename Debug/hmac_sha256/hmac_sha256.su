@@ -1,0 +1,3 @@
+../hmac_sha256/hmac_sha256.c:31:8:hmac_sha256	304	static
+../hmac_sha256/hmac_sha256.c:72:14:H	40	static
+../hmac_sha256/hmac_sha256.c:90:14:sha256	176	static
